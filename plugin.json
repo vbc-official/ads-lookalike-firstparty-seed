@@ -1,0 +1,17 @@
+{
+  "name": "ads-lookalike-firstparty-seed",
+  "displayName": "Xây dựng tệp gốc First-Party LTV cao và Advantage+ Audience",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ads-lookalike-firstparty-seed",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng tệp gốc First-Party LTV cao và Advantage+ Audience - lọc dữ liệu khách hàng First-Party chất lượng cao (RFM/LTV cao) làm tệp gốc | AI Skill Quảng cáo Tăng trưởng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ads-lookalike-firstparty-seed cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ads-lookalike-firstparty-seed"
+  ]
+}
